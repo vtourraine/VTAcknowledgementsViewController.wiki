@@ -1,5 +1,6 @@
 This is only a partial list of apps that are currently known to be using VTAcknowledgementsViewController.
 
-* [Games Keeper](http://www.studioamanga.com/contacts) by Studio AMANgA
+* [Games Keeper](http://www.studioamanga.com/gameskeeper) by Studio AMANgA
+* [Contact[s]](http://www.studioamanga.com/contacts) by Studio AMANgA
 
 Feel free to add your own apps to the above list. 
