@@ -2,5 +2,6 @@ This is only a partial list of apps that are currently known to be using VTAckno
 
 * [Games Keeper](http://www.studioamanga.com/gameskeeper) by Studio AMANgA
 * [Contact[s]](http://www.studioamanga.com/contacts) by Studio AMANgA
+* [PaperShip](http://www.papershipapp.com) by Shazino
 
 Feel free to add your own apps to the above list. 
